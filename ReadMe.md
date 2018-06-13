@@ -1,1 +1,1 @@
-Designed and developed a Pokemon GUI-based game from scratch using Java, Object-oriented programming principles and MVC design pattern. Built in collaboration with Nick Forbes. 
+Collaboratively designed and developed a Pokemon GUI-based game from scratch using Java, Object-oriented programming principles and MVC design pattern.
